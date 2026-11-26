@@ -105,7 +105,9 @@ Remote: `ssh://git@ssh.github.com:443/surab-max/best-flight-game-20261126.git`
 
 ## Commit
 
-Commit hash: 2d31701432d60b4579bc2c01ebfee2bd26c2c539
+- Game: `2d31701432d60b4579bc2c01ebfee2bd26c2c539`
+- This report added: `7fa97895ed3deae30a94878aff9fe2f5c6b01a20`
+- Submit the repo HEAD at push time (see the handoff for the exact hash).
 
 ## Status
 
